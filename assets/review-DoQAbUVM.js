@@ -1,4 +1,4 @@
-import{n as e}from"./game-ui-C34BCl6g.js";import{httpBase as t}from"./leaderboards-BxpMwv51.js";var n=`
+import{n as e}from"./game-ui-PVq0v5L8.js";import{httpBase as t}from"./leaderboards-Cq5DXMON.js";var n=`
 .vadm { position: absolute; inset: 0; overflow: auto; background: #0b1226; color: #e6ecff; font: 14px/1.45 system-ui, -apple-system, sans-serif; padding: 16px; box-sizing: border-box; }
 .vadm h1 { font-size: 20px; margin: 0 0 12px; color: #ffe9a8; }
 .vadm h2 { font-size: 16px; margin: 18px 0 8px; color: #f0c14a; }
