@@ -1,4 +1,4 @@
-import{vt as e}from"./game-audio-B30xj4o3.js";import{En as t,Tn as n,bn as r,cn as i,dn as a,fn as o,hn as s,pn as c,sn as l,un as u,vn as d,xn as f,yn as p}from"./game-ui-D2ZV021g.js";import{Hn as m,Wn as h,Xn as g,br as _}from"./game-render-BQW_9X-z.js";var v=`
+import{vt as e}from"./game-audio-cA3WA6eN.js";import{En as t,Tn as n,bn as r,cn as i,dn as a,fn as o,hn as s,pn as c,sn as l,un as u,vn as d,xn as f,yn as p}from"./game-ui-25qhD6-D.js";import{Hn as m,Wn as h,Xn as g,br as _}from"./game-render-B_pxD1Hi.js";var v=`
 .ig-root { position: fixed; inset: 0; overflow: auto; touch-action: pan-y; background: radial-gradient(circle at 30% 0%, #1b2440, #0a0d18 60%); color: #e8ecf5; font: 13px/1.35 system-ui, -apple-system, 'Segoe UI', sans-serif; }
 .ig-head { position: sticky; top: 0; z-index: 2; display: flex; gap: 14px; align-items: baseline; flex-wrap: wrap; padding: 12px 18px; background: rgba(8, 11, 22, 0.88); backdrop-filter: blur(6px); border-bottom: 1px solid #263252; }
 .ig-head h1 { margin: 0; font-size: 18px; letter-spacing: 0.06em; }
