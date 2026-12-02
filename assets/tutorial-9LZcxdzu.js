@@ -1,0 +1,1 @@
+var e=`va.tutorial.done`;function t(e){try{return localStorage.getItem(e)===`1`}catch{return!1}}function n(e){try{localStorage.setItem(e,`1`)}catch{}}var r=()=>t(e),i=()=>n(e),a=()=>n(`va.tutorial.offered`);export{a as n,r,i as t};
