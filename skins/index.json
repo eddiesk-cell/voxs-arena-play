@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "source": "real-3d-glb-codex-skin-ramps",
+  "cardSize": [
+    576,
+    770
+  ],
+  "chipSize": [
+    224,
+    224
+  ],
+  "heroes": 52,
+  "skins": [
+    "default",
+    "obsidian",
+    "celestial",
+    "frostbound",
+    "inferno",
+    "golden"
+  ],
+  "count": 312
+}
