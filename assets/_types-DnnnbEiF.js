@@ -1,1 +1,0 @@
-var e=`Aloft`,t=`Floats above the ground: takes +10% physical damage from melee and +20% from ranged attacks; hidden only in big bushes.`,n=new Set([`iselle`,`aquilae`,`noctyra`,`echoe`,`quillon`,`fenna`]);export{t as n,e as r,n as t};
