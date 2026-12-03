@@ -1,0 +1,1 @@
+export{_t as initI18n}from"./title-CiKQFiH0.js";
