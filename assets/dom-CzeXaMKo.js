@@ -1,0 +1,1 @@
+export{H as initI18n}from"./title-BXfrjVy7.js";
