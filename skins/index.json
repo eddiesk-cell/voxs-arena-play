@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "source": "real-3d-glb-codex-skin-ramps",
+  "version": 3,
+  "source": "real-3d-glb-zone-swap-4a (scripts/bake-skin-cards.mjs)",
   "cardSize": [
     576,
     770
